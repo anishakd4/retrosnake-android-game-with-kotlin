@@ -19,13 +19,13 @@ class GameActivity: AppCompatActivity(), SurfaceHolder.Callback {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        setContentView(R.layout.activity_game);
+        setContentView(R.layout.activity_game)
 
-        btn_click = MediaPlayer.create(this, R.raw.btn_click);
+        btn_click = MediaPlayer.create(this, R.raw.btn_click)
 
-        surfaceView = findViewById(R.id.surfaceView);
-        surfaceView?.holder?.addCallback(this);
-        surfaceView?.setFocusable(true);
+        surfaceView = findViewById(R.id.surfaceView)
+        surfaceView?.holder?.addCallback(this)
+        surfaceView?.setFocusable(true)
 
         AppConstants.initialization(this);
     }
